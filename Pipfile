@@ -1,0 +1,27 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+asyncpg = "*"
+nest-asyncio = "*"
+pandas = "*"
+openpyxl = "*"
+requests = "*"
+schedule = "*"
+backoff = "*"
+ratelimit = "*"
+dotenv = "*"
+psycopg2-binary = "*"
+matplotlib = "*"
+scipy = "*"
+pymannkendall = "*"
+statsmodels = "*"
+seaborn = "*"
+
+[dev-packages]
+ipykernel = "*"
+
+[requires]
+python_version = "3.12.6"

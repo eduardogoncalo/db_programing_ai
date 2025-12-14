@@ -1,0 +1,8 @@
+.env
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+EOF

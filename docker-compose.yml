@@ -1,0 +1,16 @@
+services:
+
+  postgres:
+    image: docker.io/pgvector/pgvector:pg17
+    container_name: postgres
+    environment:
+      POSTGRES_USER: programing_ai
+      POSTGRES_PASSWORD: programing_ai
+      POSTGRES_DB: programing_ai_db
+    ports:
+      - 5432:5432
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
